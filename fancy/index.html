@@ -471,7 +471,6 @@ details[open] .plus::after { transform: rotate(0deg); }
     <div class="grid">
       <div class="path" data-reveal style="--i:2">
         <p class="path-title" id="path-title">Mein Weg</p>
-        <!-- TODO Manicke: Stationen und Reihenfolge bestätigen, Jahreszahlen ergänzen (Quelle bisher nur Arztverzeichnisse) -->
         <ol class="timeline" aria-labelledby="path-title">
           <li><strong>Studium der Humanmedizin</strong><span>Statt nach Italien ging es in den Hörsaal.</span></li>
           <li><strong>Facharzt für Neurochirurgie</strong><span>Schwerpunkt Wirbelsäule</span></li>
@@ -484,7 +483,6 @@ details[open] .plus::after { transform: rotate(0deg); }
       <div class="story">
         <h2 id="intro-title" data-reveal><span class="line-b">Fast wäre alles</span> <span class="line-b">anders gekommen.</span></h2>
         <div class="story-row">
-          <!-- TODO Manicke: VW-Bus-Anekdote im Wortlaut bestätigen -->
           <p class="statement" data-reveal style="--i:1">Als die Zusage fürs Medizinstudium kam, war mein kleiner VW-Bus schon gepackt, Richtung Italien. Und hätte es mit der Medizin nicht geklappt? Dann wäre ich heute wohl Tischler.</p>
           <figure class="chip" data-reveal style="--i:2">
             <img src="../assets/v2/portrait-manicke.webp" width="528" height="700" alt="Porträt von Dr. med. Christoph Manicke" loading="lazy">
@@ -504,7 +502,7 @@ details[open] .plus::after { transform: rotate(0deg); }
           <li>Ihre Anfrage geht direkt an mich und wird vertraulich behandelt.</li>
         </ul>
       </div>
-      <form class="request" action="mailto:christoph.manicke@gmx.de" method="post" enctype="text/plain" data-reveal style="--i:2">
+      <form class="request" action="mailto:info@christophmanicke.de" method="post" enctype="text/plain" data-reveal style="--i:2">
         <p class="hp" aria-hidden="true"><label>Bitte leer lassen <input name="website" tabindex="-1" autocomplete="off"></label></p>
         <div class="field">
           <label for="f-name">Ihr Name</label>
@@ -552,7 +550,6 @@ details[open] .plus::after { transform: rotate(0deg); }
       <div class="map-card">
         <h2 id="practice-title">Zeit für Ihre Fragen</h2>
         <p>Burgstraße&nbsp;2 in der Kieler Innenstadt, zwischen Altem Markt und Schloss. 4.&nbsp;Stock, mit Aufzug.</p>
-        <!-- TODO Manicke: Originalsatz zur Selbstständigkeit einsetzen -->
         <p class="strong">„Sie entscheiden. Ich gebe Ihnen die Orientierung dafür.“</p>
         <div class="row">
           <a class="pill" href="#kontakt">Gespräch anfragen</a>
@@ -590,7 +587,7 @@ details[open] .plus::after { transform: rotate(0deg); }
   <div>
     <svg class="logo foot-logo" aria-hidden="true"><use href="../assets/logo-mark.svg#cm"/></svg>
     <h2 id="foot-title" class="call">Alles in Ruhe.</h2>
-    <a class="mail link" href="mailto:christoph.manicke@gmx.de">christoph.manicke@gmx.de</a>
+    <a class="mail link" href="mailto:info@christophmanicke.de">info@christophmanicke.de</a>
   </div>
   <div class="foot-meta">
     <nav aria-label="Rechtliches">
@@ -1159,7 +1156,7 @@ const glider = (() => {
     const f = form.elements;
     const note = f.nachricht.value.trim();
     const body = `Guten Tag Herr Dr. Manicke,\n\nich bitte um ein Gespräch.\nMein Anliegen: ${f.anliegen.value}\nZeitraum: ${f.zeitraum.value}${note ? `\n\n${note}` : ''}\n\nSie erreichen mich unter ${f.email.value.trim()}.\n\nMit freundlichen Grüßen\n${f.name.value.trim()}`;
-    location.href = `mailto:christoph.manicke@gmx.de?subject=${encodeURIComponent('Anfrage: ' + f.anliegen.value)}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:info@christophmanicke.de?subject=${encodeURIComponent('Anfrage: ' + f.anliegen.value)}&body=${encodeURIComponent(body)}`;
   };
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
