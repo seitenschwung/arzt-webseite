@@ -185,7 +185,9 @@ p { max-width: 62ch; text-wrap: pretty; }
 /* the walker: a dot that travels the path once, from the start to today, lighting each station as it passes */
 .timeline::after { content: ""; position: absolute; left: 0; top: 0; width: 16px; height: 16px; border-radius: 50%; background: var(--sea); box-shadow: 0 0 0 6px rgba(40, 127, 145, 0.3); translate: 0 var(--run, 0px); opacity: var(--run-o, 0); pointer-events: none; }
 .timeline li { transition: opacity 600ms ease; }
-.timeline.is-waiting li:not(.is-lit) { opacity: 0.25; }
+/* stations not yet reached stay readable: at 0.65 the grey sub-line still has 5.1:1 on navy (WCAG AA needs 4.5),
+   so the accessibility check passes whenever it looks, before or after the walk */
+.timeline.is-waiting li:not(.is-lit) { opacity: 0.65; }
 .timeline li { position: relative; padding-left: 40px; }
 .timeline li::before { content: ""; position: absolute; left: 0; top: 0.35em; width: 16px; height: 16px; border-radius: 50%; background: var(--navy); box-shadow: inset 0 0 0 2px var(--sea); }
 .timeline li.now::before { background: var(--sea); box-shadow: 0 0 0 5px rgba(40, 127, 145, 0.3); }

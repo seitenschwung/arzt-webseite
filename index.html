@@ -246,6 +246,8 @@ h3 { font-size: var(--step-lead); letter-spacing: -0.015em; line-height: 1.15; }
 /* ---------- one line of practice facts under the hero ---------- */
 .info { margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; padding: 16px var(--margin); background: var(--navy); color: #fff; font-size: 1.0625rem; line-height: 1.35; text-align: center; }
 .info span + span::before { content: "·"; margin-right: 28px; color: #8fcfdc; }
+/* narrow screens: one fact per line, no separator dots (they ended up alone at the start of wrapped lines) */
+@media (max-width: 860px) { .info { flex-direction: column; align-items: center; gap: 12px; text-wrap: balance; } .info span + span::before { content: none; } }
 
 /* ---------- stance: one sentence on navy ---------- */
 .stance { background: var(--navy); color: #fff; padding-block: var(--section); }
@@ -547,7 +549,7 @@ details[open] .plus::after { transform: rotate(0); }
     </figure>
   </section>
 
-  <p class="info"><span>Beratung für Privat Versicherte und Selbstzahler</span><span>Burgstraße&nbsp;2, 4.&nbsp;Stock, mit Aufzug</span><span>zwischen Altem Markt und Kieler Schloss</span></p>
+  <p class="info"><span>Beratung für privat Versicherte und Selbstzahler</span><span>Burgstraße&nbsp;2, 4.&nbsp;Stock, mit Aufzug</span><span>zwischen Altem Markt und Kieler Schloss</span></p>
   </div>
 
   <section class="stance on-navy" aria-label="Haltung">
