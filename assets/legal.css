@@ -44,4 +44,6 @@ footer nav { display: flex; gap: 24px; }
 @media (max-width: 767px) {
   main { margin-left: 0; }
   footer { flex-direction: column; gap: 8px; }
+  /* stand-alone links get a thumb-sized hit area (44px) on phones */
+  .bar a:not(.home), footer nav a { display: inline-flex; align-items: center; min-height: 44px; }
 }

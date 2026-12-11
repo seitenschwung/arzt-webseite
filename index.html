@@ -231,6 +231,8 @@ h3 { font-size: var(--step-lead); letter-spacing: -0.015em; line-height: 1.15; }
 .hero h1 .ln { white-space: nowrap; }
 .hero h1 { font-size: clamp(2.2rem, min(1rem + 3.5vw, 9vh), 4.5rem); font-weight: 680; letter-spacing: -0.04em; line-height: 0.98; }
 .hero h1 em { font-style: normal; color: var(--sea-2); }
+/* small phones: "Neurochirurgische" stays on one line (nowrap), so the size follows the width; at 320px it was 34px wider than the screen */
+@media (max-width: 480px) { .hero h1 { font-size: min(2.2rem, calc((100vw - 2 * var(--margin)) / 9.6)); } }
 .hero .label::before { display: none; }
 .hero .lede { max-width: 34em; font-size: var(--step-lead); line-height: 1.4; color: #2b3345; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
@@ -269,7 +271,7 @@ h3 { font-size: var(--step-lead); letter-spacing: -0.015em; line-height: 1.15; }
 .spine-fact-card { position: relative; max-width: 46em; margin-top: 14px; padding: 20px 52px 22px 24px; border-left: 3px solid #8fcfdc; border-radius: 0 12px 12px 0; background: rgb(255 255 255 / 0.09); }
 .sf-kicker { color: #8fcfdc; font-weight: 700; letter-spacing: 0.04em; font-size: var(--step-small); }
 .sf-text { margin-top: 6px; font-size: var(--step-lead); line-height: 1.4; color: #fff; text-wrap: pretty; }
-.sf-close { position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: transparent; color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.sf-close { position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer; }
 .sf-close:hover { background: rgb(255 255 255 / 0.14); }
 .sf-close:focus-visible { outline: 2px solid #8fcfdc; }
 @media (prefers-reduced-motion: reduce) { .spine-fact { transition: none; } }
@@ -364,7 +366,7 @@ h3 { font-size: var(--step-lead); letter-spacing: -0.015em; line-height: 1.15; }
 .map-card h2 { font-size: clamp(1.75rem, 1.2rem + 1.8vw, 2.75rem); }
 .map-card p { margin-top: 14px; color: #2b3345; }
 .map-card address { margin-top: 14px; font-style: normal; font-weight: 560; font-size: var(--step-lead); line-height: 1.3; }
-.map-card .tlink { display: inline-block; margin-top: 22px; }
+.map-card .tlink { display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; }
 
 /* ---------- faq ---------- */
 .faq details { border-bottom: 1px solid var(--rule); }
@@ -549,7 +551,7 @@ details[open] .plus::after { transform: rotate(0); }
     </figure>
   </section>
 
-  <p class="info"><span>Beratung für privat Versicherte und Selbstzahler</span><span>Burgstraße&nbsp;2, 4.&nbsp;Stock, mit Aufzug</span><span>zwischen Altem Markt und Kieler Schloss</span></p>
+  <p class="info"><span>Beratung für privat&nbsp;Versicherte und Selbstzahler</span><span>Burgstraße&nbsp;2, 4.&nbsp;Stock, mit Aufzug</span><span>zwischen Altem Markt und Kieler Schloss</span></p>
   </div>
 
   <section class="stance on-navy" aria-label="Haltung">
