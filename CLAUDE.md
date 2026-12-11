@@ -6,7 +6,6 @@ Live: https://christophmanicke.de (Coolify). Texte deutsch, Code-Kommentare engl
 ## Wo liegt was
 - `index.html` (~840 Zeilen): die ganze Seite, CSS und JS inline (Wirbelsäule, Scroll-Szenen, FAQ, Kontaktformular).
 - `impressum.html`, `datenschutz.html` (+ `assets/legal.css`), `robots.txt`, `sitemap.xml`.
-- `fancy/index.html`: Variante der Seite, wird mit ausgeliefert (Dockerfile prüft sie).
 - `assets/`: Bilder/Fonts/Video. `assets/credits.json` = Lizenzdaten; Bildnachweis steht in `index.html#bildnachweis`.
 - `mailer/`: `server.mjs` (HTTP, Port 3000), `lib.mjs` (Validierung/Mail), Tests `*.test.mjs`; einzige Dependency nodemailer (gepinnt).
 - `nginx.conf`: Port 8080, `/healthz`, `/version.txt`, Weiterleitung www/alt -> Hauptdomain, `/api/anfrage` -> Mailer (5 Req/min).
@@ -32,7 +31,7 @@ Live: https://christophmanicke.de (Coolify). Texte deutsch, Code-Kommentare engl
 - Branch `claude/issue-N` bei Issue-Aufgaben.
 
 ## Konventionen und Stolperstellen
-- Nur Bilder, deren Dateiname in `index.html`, `impressum.html`, `datenschutz.html` oder `fancy/index.html` vorkommt, landen im Image
+- Nur Bilder, deren Dateiname in `index.html`, `impressum.html`, oder `datenschutz.html` vorkommt, landen im Image
   (Dockerfile löscht den Rest). Neue Asset-Namen also in einer Seite referenzieren.
 - Nie `assets/v2/l4-l5-disc-herniation.png` (Patientendaten) oder Dateien mit `herniation`/`sagittal` im Namen ausliefern; der Test-Stage schlägt sonst fehl.
 - Neue Bilder: `.webp` (bei großen Fotos mehrere Breiten wie `-800/-1200/-1600`), Lizenz in `assets/credits.json` und im Bildnachweis ergänzen.
