@@ -34,7 +34,7 @@
    "image": "https://christophmanicke.de/assets/og-foerde.jpg",
    "logo": "https://christophmanicke.de/assets/logo-mark.svg",
    "telephone": "+491726347706",
-   "email": "info@christophmanicke.de",
+   "email": "christoph.manicke@gmx.de",
    "medicalSpecialty": "Neurosurgery",
    "description": "Privatpraxis für Neurochirurgie in Kiel mit Schwerpunkt Wirbelsäule: Zweitmeinung vor Operationen und Beratung bei Rücken-, Nacken- und Beinbeschwerden.",
    "address": {
@@ -631,11 +631,11 @@ details[open] .plus::after { transform: rotate(0); }
         <p class="lead" data-reveal style="--i:2">Schreiben Sie mir kurz, worum es geht. Ich melde mich persönlich bei Ihnen, und wir finden in Ruhe einen Termin.</p>
         <dl data-reveal style="--i:3">
           <div><dt>Telefon</dt><dd><a href="tel:+491726347706">0172&nbsp;634&nbsp;77&nbsp;06</a></dd></div>
-          <div><dt>E-Mail</dt><dd><a href="mailto:info@christophmanicke.de">info@christophmanicke.de</a></dd></div>
+          <div><dt>E-Mail</dt><dd><a href="mailto:christoph.manicke@gmx.de">christoph.manicke@gmx.de</a></dd></div>
           <div><dt>Praxis</dt><dd>Burgstraße&nbsp;2, 4.&nbsp;Stock<br>24103&nbsp;Kiel</dd></div>
         </dl>
       </div>
-      <form class="request" action="mailto:info@christophmanicke.de" method="post" enctype="text/plain" data-reveal style="--i:2">
+      <form class="request" action="mailto:christoph.manicke@gmx.de" method="post" enctype="text/plain" data-reveal style="--i:2">
         <p class="hp" aria-hidden="true"><label>Bitte leer lassen <input name="website" tabindex="-1" autocomplete="off"></label></p>
         <div class="cell">
           <label for="f-name">Ihr Name</label>
@@ -718,7 +718,7 @@ details[open] .plus::after { transform: rotate(0); }
         <p><b>Dr. med. Christoph Manicke</b>Facharzt für Neurochirurgie<br>Schwerpunkt Wirbelsäule</p>
       </div>
       <address>Burgstraße&nbsp;2, 4.&nbsp;Stock<br>24103&nbsp;Kiel<br><span>Sprechstunde nach Vereinbarung</span></address>
-      <p class="foot-mail"><a href="mailto:info@christophmanicke.de">info@christophmanicke.de</a><br><a href="#kontakt">Zum Anfrageformular</a></p>
+      <p class="foot-mail"><a href="mailto:christoph.manicke@gmx.de">christoph.manicke@gmx.de</a><br><a href="#kontakt">Zum Anfrageformular</a></p>
       <nav aria-label="Rechtliches">
         <a href="impressum.html">Impressum</a>
         <a href="datenschutz.html">Datenschutz</a>
@@ -781,7 +781,7 @@ details[open] .plus::after { transform: rotate(0); }
     const note = f.nachricht.value.trim();
     const tel = f.telefon.value.trim();
     const body = `Guten Tag Herr Dr. Manicke,\n\nich bitte um ein Gespräch.\nMein Anliegen: ${f.anliegen.value}\nZeitraum: ${f.zeitraum.value}${note ? `\n\n${note}` : ''}\n\nSie erreichen mich unter ${f.email.value.trim()}${tel ? ` oder ${tel}` : ''}.\n\nMit freundlichen Grüßen\n${f.name.value.trim()}`;
-    location.href = `mailto:info@christophmanicke.de?subject=${encodeURIComponent('Anfrage: ' + f.anliegen.value)}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:christoph.manicke@gmx.de?subject=${encodeURIComponent('Anfrage: ' + f.anliegen.value)}&body=${encodeURIComponent(body)}`;
   };
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
