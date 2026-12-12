@@ -1,0 +1,20 @@
+{
+  "sha": "04dc05c751f2149a920e85e2674a0e7eb9c12b79",
+  "pages": [
+    {
+      "slug": "datenschutz.html",
+      "path": "/datenschutz.html",
+      "hash": "92dcd8b7ca0f6937c98669c041b4025800f709d11b0f92e505aeb2f3f4f66997"
+    },
+    {
+      "slug": "home",
+      "path": "/",
+      "hash": "738b7b70eed89cdfa78f5687215ce8aa37b5a980b7f4ff07fa99df952ee17670"
+    },
+    {
+      "slug": "impressum.html",
+      "path": "/impressum.html",
+      "hash": "0010393b44584590fffb81a85096af873aefd33ead1ef2650699a10409388280"
+    }
+  ]
+}
